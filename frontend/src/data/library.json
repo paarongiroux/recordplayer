@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Lovely Gold",
+    "artist": "Michael Yonkers",
+    "cover": "/src/assets/album_covers/lovely-gold.jpg"
+  },
+  {
+    "title": "Exit from the Ultra-World",
+    "artist": "Perfect Angels",
+    "cover": "/src/assets/album_covers/exit-from-ultra-world.jpg"
+  },
+  {
+    "title": "Trick",
+    "artist": "Alex G",
+    "cover": "/src/assets/album_covers/trick.jpg"
+  },
+  {
+    "title": "Not So Deep As A Well",
+    "artist": "Myriam Gendron",
+    "cover": "/src/assets/album_covers/not-so-deep.jpg"
+  },
+  {
+    "title": "Jewellry",
+    "artist": "Micachu & The Shapes",
+    "cover": "/src/assets/album_covers/jewellry.jpg"
+  }
+]
